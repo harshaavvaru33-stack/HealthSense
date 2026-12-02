@@ -95,12 +95,15 @@ vectorizer. They do not need to train the model every time they start.
 
 ## 3. Dataset
 
-**Dataset name:** Symptom2Disease\
-**Source:** Kaggle
+## Dataset
 
-The dataset contains written symptom descriptions and their
-corresponding category labels.
+- **Dataset Name:** Symptom2Disease
+- **Source:** [Kaggle – Symptom2Disease](https://www.kaggle.com/datasets/niyarrbarman/symptom2disease)
+- **Original Records:** 1,200
+- **Disease Categories:** 24
+- **License:** CC0 – Public Domain
 
+The dataset is used for academic and educational purposes in the HealthSense project.
   Column         Meaning                                    Use
   -------------- ------------------------------------------ -----------------------------
   `text`         Written symptom description                Input feature
