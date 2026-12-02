@@ -100,6 +100,8 @@ vectorizer. They do not need to train the model every time they start.
 - **Dataset Name:** Symptom2Disease
 - **Source:** [Kaggle – Symptom2Disease](https://www.kaggle.com/datasets/niyarrbarman/symptom2disease)
 - **Original Records:** 1,200
+- **Cleaned Records:** 1,153
+- **Duplicate Records Removed:** 47
 - **Disease Categories:** 24
 - **License:** CC0 – Public Domain
 
@@ -315,9 +317,7 @@ HealthSense/
 |   |-- evaluation_results.pkl
 |
 |-- notebooks/
-|   |-- Healthsense.ipynb
 |   |-- Healthsense_corrected.ipynb
-|   |-- Healthsense_training_reviewed.ipynb
 |
 |-- src/
 |   |-- preprocessing.py
@@ -876,7 +876,3 @@ advice. A predicted category does not confirm that a person has a
 disease.**
 
 
-python app.py
-python -m streamlit run streamlit_app.py
-streamlit run streamlit_app.py
-Copy-Item streamlit_app.py streamlit_app_backup.py
